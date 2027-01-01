@@ -2,10 +2,10 @@
 
 A curated, evidence-first list of **recursive self-improvement (RSI)** research: AI systems that improve their own weights, prompts, memory, skills, tools, workflows, source code, or the improvement mechanism itself.
 
-- Total entries: **315**
-- arXiv entries: **288 (91.4%)**
-- Entries with released code: **154 (48.9%)**
-- Entries from 2025 onward (excluding foundations): **265/265 (100.0%)**
+- Total entries: **316**
+- arXiv entries: **289 (91.5%)**
+- Entries with released code: **154 (48.7%)**
+- Entries from 2025 onward (excluding foundations): **266/266 (100.0%)**
 - Categories: **13**
 - Last verified: **2026-08-13**
 - Language: [English](./README.md) | [中文](./README_zh.md)
@@ -49,7 +49,7 @@ A curated, evidence-first list of **recursive self-improvement (RSI)** research:
 | Foundations & Theory | 50 |
 | Self-Improving Training | 34 |
 | Self-Play & Zero-Data Reasoning | 26 |
-| Memory, Experience & Skills | 22 |
+| Memory, Experience & Skills | 23 |
 | Self-Modifying Agents & Scaffolds | 25 |
 | Context, Prompt & Workflow Optimization | 14 |
 | Multi-Agent Co-Evolution | 11 |
@@ -212,6 +212,7 @@ Agents that improve with frozen weights by accumulating what they have done: cas
 
 | Paper | Link | Stars | Date | Tags | Summary |
 | --- | --- | --- | --- | --- | --- |
+| Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction | [arXiv](https://arxiv.org/abs/2611.10439) | - | 2026.11 | memory, experience-reuse, multi-agent | Distills independent user-agent trajectories into lessons and scopes each to a user-agent pair, user, agent, or all, by whom it benefits and what it may disclose, raising pass rates up to 16 points over no memory. |
 | RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States | [arXiv](https://arxiv.org/abs/2608.02508) | [![star](https://img.shields.io/github/stars/YOUNG-fnxm/RoMeRL?style=flat-square&label=star&color=f4b400)](https://github.com/YOUNG-fnxm/RoMeRL) | 2026.08 | memory, experience-reuse, reinforcement-learning | Replaces per-trajectory memory utilities with a fixed 2x2 per-task state factored by outcome polarity and memory dynamics, concentrating sparse feedback and escaping the memory-reward trap: 0.753 versus 0.724 average with an 84% smaller pool. |
 | AdaMEM: Test-Time Adaptive Memory for Language Agents | [arXiv](https://arxiv.org/abs/2606.05684) | [![star](https://img.shields.io/github/stars/yunx-z/AdaMEM?style=flat-square&label=star&color=f4b400)](https://github.com/yunx-z/AdaMEM) | 2026.06 | memory, experience-reuse, test-time-training | AdaMEM pairs an offline trajectory memory with a short-term strategy the agent regenerates mid-episode on its own refresh decision, plus step-level rejection-sampling SFT, lifting ALFWorld unseen to 58.2% and scaling monotonically with retrieval budget. |
 | Forget to Improve: On-Device LLM-Agent Continual Learning via Budget-Curated Memory | [arXiv](https://arxiv.org/abs/2606.25115) | - | 2026.06 | memory, experience-reuse, continual-learning, forgetting | Scores each memory entry by net value per byte to drive eviction, peer sharing, and provenance-gated admission, so on-device agents improve from curated experience alone: 0.605 vs 0.528 accuracy at 2.7x less memory. |

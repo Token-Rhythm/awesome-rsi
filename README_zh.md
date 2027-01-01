@@ -2,10 +2,10 @@
 
 一份以证据为先的**递归自我改进（RSI）**研究清单：能够改进自身权重、提示、记忆、技能、工具、工作流、源代码，乃至改进机制本身的 AI 系统。
 
-- 条目总数: **315**
-- arXiv 条目: **288 (91.4%)**
-- 已开源代码的条目: **154 (48.9%)**
-- 2025 年及以后的条目（不含基础理论）: **265/265 (100.0%)**
+- 条目总数: **316**
+- arXiv 条目: **289 (91.5%)**
+- 已开源代码的条目: **154 (48.7%)**
+- 2025 年及以后的条目（不含基础理论）: **266/266 (100.0%)**
 - 分类数: **13**
 - 最近校验: **2026-08-13**
 - 语言: [English](./README.md) | [中文](./README_zh.md)
@@ -49,7 +49,7 @@
 | 基础与理论 | 50 |
 | 自我改进训练 | 34 |
 | 自博弈与零数据推理 | 26 |
-| 记忆、经验与技能 | 22 |
+| 记忆、经验与技能 | 23 |
 | 自修改智能体与脚手架 | 25 |
 | 上下文、提示与工作流优化 | 14 |
 | 多智能体协同进化 | 11 |
@@ -212,6 +212,7 @@
 
 | 论文 | 链接 | Stars | 日期 | 标签 | 摘要 |
 | --- | --- | --- | --- | --- | --- |
+| Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction | [arXiv](https://arxiv.org/abs/2611.10439) | - | 2026.11 | memory, experience-reuse, multi-agent | 将各用户与智能体的独立交互轨迹蒸馏为经验，并依据谁能受益、可披露哪些信息，将每条经验归入用户-智能体对、用户、智能体或全局范围，通过率较无记忆最多提升 16 个百分点。 |
 | RoMeRL: Balancing Feedback Coverage and the Memory-Reward Trap in Self-Evolving Agent Memory via Reduced-Order Utility States | [arXiv](https://arxiv.org/abs/2608.02508) | [![star](https://img.shields.io/github/stars/YOUNG-fnxm/RoMeRL?style=flat-square&label=star&color=f4b400)](https://github.com/YOUNG-fnxm/RoMeRL) | 2026.08 | memory, experience-reuse, reinforcement-learning | 用按结果极性与记忆动态因子化的固定 2x2 任务级状态取代逐轨迹记忆效用，把稀疏反馈集中到有限支撑上并规避 memory-reward 陷阱：平均分 0.753 对 0.724，记忆池缩小 84%。 |
 | AdaMEM: Test-Time Adaptive Memory for Language Agents | [arXiv](https://arxiv.org/abs/2606.05684) | [![star](https://img.shields.io/github/stars/yunx-z/AdaMEM?style=flat-square&label=star&color=f4b400)](https://github.com/yunx-z/AdaMEM) | 2026.06 | memory, experience-reuse, test-time-training | AdaMEM 将离线轨迹记忆与由智能体自行决定何时刷新的短期策略记忆相结合，并加入步级拒绝采样 SFT，把 ALFWorld unseen 提升到 58.2%，且性能随检索预算单调提升。 |
 | Forget to Improve: On-Device LLM-Agent Continual Learning via Budget-Curated Memory | [arXiv](https://arxiv.org/abs/2606.25115) | - | 2026.06 | memory, experience-reuse, continual-learning, forgetting | 以每字节净价值这一单一评分驱动记忆条目的淘汰、对等共享与来源门控准入，使端侧智能体仅靠精选经验即可提升：准确率 0.605 对 0.528，峰值内存降低 2.7 倍。 |
