@@ -3642,3 +3642,14 @@
   landmark: true
   summary: "Since designing machines is itself an intellectual activity, an ultraintelligent machine would design still better ones, yielding an intelligence explosion — the last invention humanity need make, provided the first machine stays docile enough to remain controllable."
   summary_zh: "由于设计机器本身就是一项智力活动，超智能机器会设计出更强的机器，从而引发智能爆炸——这是人类需要做出的最后一项发明，前提是第一台机器足够温顺、仍可被控制。"
+- id: mixua
+  title: "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction"
+  url: "https://arxiv.org/abs/2611.10439"
+  link_label: arXiv
+  date: 2026-11
+  venue: arXiv
+  authors: Wang et al.
+  category: memory-experience-agents
+  tags: [memory, experience-reuse, multi-agent]
+  summary: "Distills independent user-agent trajectories into lessons and scopes each to a user-agent pair, user, agent, or all, by whom it benefits and what it may disclose, raising pass rates up to 16 points over no memory."
+  summary_zh: "将各用户与智能体的独立交互轨迹蒸馏为经验，并依据谁能受益、可披露哪些信息，将每条经验归入用户-智能体对、用户、智能体或全局范围，通过率较无记忆最多提升 16 个百分点。"
